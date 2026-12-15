@@ -9,6 +9,7 @@
   </div>
 
   <p align="center">
+    <a href="https://heqin-zhu-structrfm-demo.hf.space/"><strong>Project Page &amp; Live Demo</strong></a> |
     <a href="https://www.biorxiv.org/content/early/2025/08/07/2025.08.06.668731">bioRxiv</a> |
     <a href="https://www.biorxiv.org/content/early/2025/08/07/2025.08.06.668731.full.pdf">PDF</a> |
     <a href="https://github.com/heqin-zhu/structRFM">GitHub</a> |
